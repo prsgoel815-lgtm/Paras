@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sticksure Papers | Premium Adhesive & Paper Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .gradient-bg { background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); }
+        .product-card:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans text-gray-800">
+
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-blue-800 tracking-tighter">
+                STICKSURE<span class="text-blue-500">PAPERS</span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#home" class="hover:text-blue-600">Home</a>
+                <a href="#products" class="hover:text-blue-600">Products</a>
+                <a href="#about" class="hover:text-blue-600">About Us</a>
+                <a href="#contact" class="bg-blue-600 text-white px-5 py-2 rounded-full hover:bg-blue-700 transition">Inquiry</a>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="gradient-bg text-white py-20 px-6">
+        <div class="container mx-auto text-center">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6">Premium Adhesive & Paper Solutions</h1>
+            <p class="text-xl mb-10 opacity-90 max-w-2xl mx-auto">Providing high-quality gumming sheets, rolls, and specialty films for all your industrial and commercial needs.</p>
+            <a href="#products" class="bg-white text-blue-800 font-bold py-3 px-8 rounded-lg shadow-lg hover:bg-gray-100 uppercase tracking-wider">View Catalog</a>
+        </div>
+    </header>
+
+    <section id="products" class="py-20 container mx-auto px-6">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">Our Product Range</h2>
+            <div class="w-24 h-1 bg-blue-600 mx-auto"></div>
+            <p class="mt-4 text-gray-600">Available in both high-quality sheets and rolls.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <script>
+                const products = [
+                    { title: "Chromo Gumming", desc: "Premium sticker sheets & rolls with high gloss finish.", icon: "fa-layer-group" },
+                    { title: "Matte Gumming", desc: "Non-reflective surface for elegant labeling applications.", icon: "fa-sheet-plastic" },
+                    { title: "Woodfree Gumming", desc: "High-quality woodfree paper for standard adhesive needs.", icon: "fa-tree" },
+                    { title: "PP White/Vinyl", desc: "Durable, waterproof white vinyl for long-lasting stickers.", icon: "fa-fill-drip" },
+                    { title: "DT Gumming", desc: "Direct Thermal sheets for efficient barcode and label printing.", icon: "fa-print" },
+                    { title: "Fluorescent Gumming", desc: "High-visibility neon colors for warnings and highlights.", icon: "fa-lightbulb" },
+                    { title: "Hologram Foil", desc: "Specialty security and decorative holographic gumming.", icon: "fa-certificate" },
+                    { title: "PP Silver Gumming", desc: "Metallic finish silver film for premium branding.", icon: "fa-coins" },
+                    { title: "Tyvek Paper", desc: "Tear-resistant, breathable high-density polyethylene fibers.", icon: "fa-shield-halved" },
+                    { title: "Release Liner", desc: "Silicone coated paper for smooth peeling and protection.", icon: "fa-scroll" },
+                    { title: "Butter Paper", desc: "Greaseproof and moisture-resistant specialty paper.", icon: "fa-bread-slice" },
+                    { title: "BOPP & Polyester Film", desc: "High-strength films for packaging and industrial use.", icon: "fa-film" },
+                    { title: "Tracing Paper", desc: "Translucent paper for architects, designers, and engineers.", icon: "fa-pen-nib" },
+                    { title: "Lamination Films", desc: "Glossy and matte finishes to protect your print media.", icon: "fa-clone" }
+                ];
+
+                document.write(products.map(p => `
+                    <div class="product-card bg-white p-8 rounded-xl shadow-sm border border-gray-100 flex flex-col items-start">
+                        <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center mb-6">
+                            <i class="fas ${p.icon} text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3">${p.title}</h3>
+                        <p class="text-gray-600 mb-4">${p.desc}</p>
+                        <span class="text-xs font-bold text-blue-500 uppercase">Available: Sheets & Rolls</span>
+                    </div>
+                `).join(''));
+            </script>
+        </div>
+    </section>
+
+    <section id="contact" class="bg-gray-900 text-white py-20">
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12">
+            <div>
+                <h2 class="text-3xl font-bold mb-6">Get a Quote</h2>
+                <p class="text-gray-400 mb-8">Looking for specific dimensions or bulk pricing? Send us a message and our team will get back to you within 24 hours.</p>
+                <div class="space-y-4">
+                    <div class="flex items-center"><i class="fas fa-phone w-8 text-blue-400"></i> +1 (234) 567-890</div>
+                    <div class="flex items-center"><i class="fas fa-envelope w-8 text-blue-400"></i> sales@sticksurepapers.com</div>
+                    <div class="flex items-center"><i class="fas fa-location-dot w-8 text-blue-400"></i> Industrial Area, Block C, Paper Market</div>
+                </div>
+            </div>
+            <form class="bg-white p-8 rounded-xl text-gray-900">
+                <div class="grid grid-cols-2 gap-4 mb-4">
+                    <input type="text" placeholder="Name" class="p-3 bg-gray-100 rounded border-none focus:ring-2 focus:ring-blue-500">
+                    <input type="email" placeholder="Email" class="p-3 bg-gray-100 rounded border-none focus:ring-2 focus:ring-blue-500">
+                </div>
+                <select class="w-full p-3 bg-gray-100 rounded border-none mb-4 focus:ring-2 focus:ring-blue-500">
+                    <option>Select SKU</option>
+                    <option>Chromo Gumming</option>
+                    <option>Vinyl/PP White</option>
+                    <option>Lamination Films</option>
+                    <option>Other</option>
+                </select>
+                <textarea rows="4" placeholder="Your Requirement (Quantity, GSM, Size)" class="w-full p-3 bg-gray-100 rounded border-none mb-4 focus:ring-2 focus:ring-blue-500"></textarea>
+                <button type="button" class="w-full bg-blue-600 text-white font-bold py-3 rounded hover:bg-blue-700">SEND INQUIRY</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-black text-gray-500 py-8 text-center text-sm">
+        <p>&copy; 2026 STICKSURE PAPERS. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
